@@ -1,0 +1,38 @@
+# Lider 10
+
+> Multichannel ERP for marketplace sellers: AI written listings, one stock
+> across every channel, shipping and labels, ACOS driven ads, automatic
+> promotions and real profit per order.
+
+## Languages
+- English: https://lider10global.com/
+- Spanish: https://lider10global.com/es/
+- Portuguese: https://lider10global.com/pt/
+- Brazilian site (Portuguese, domestic): https://lider10.com.br
+
+## Channels integrated and running today
+- TikTok Shop
+- Shein
+- Mercado Libre
+- Shopee
+
+## Channels in development, not yet available
+- Amazon
+- eBay
+- Temu
+- AliExpress
+
+## What it does not do
+- It does not issue tax documents outside Brazil. Inside Brazil it issues
+  the Brazilian electronic invoice (NF-e) automatically on paid orders.
+- Card and bank payment outside Brazil is not live yet: a paid plan starts
+  with a conversation and the account is opened by hand.
+
+## Pricing
+Start is free forever (600 orders a month, 2 stores). Paid plans run from
+$29.00 a month. Paying yearly gives 12 months for the price of 9.
+See https://lider10global.com/#pricing
+
+## Contact
+- contato@lider10.com.br
+- WhatsApp: +5537991960195
