@@ -32,6 +32,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/integrations/amazon/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/amazon/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/integrations/ebay/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/ebay/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/integrations/temu/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/temu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/temu/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/temu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/temu/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/integrations/aliexpress/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
+  </url>
+  <url>
     <loc>https://lider10global.com/es/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -62,6 +102,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/es/integraciones/amazon/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/amazon/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/ebay/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/ebay/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/temu/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/temu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/temu/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/temu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/temu/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/aliexpress/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
+  </url>
+  <url>
     <loc>https://lider10global.com/pt/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -90,5 +170,45 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/tiktok-shop/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/tiktok-shop/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/amazon/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/amazon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/amazon/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/ebay/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/ebay/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/ebay/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/temu/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/temu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/temu/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/temu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/temu/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/aliexpress/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/aliexpress/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
   </url>
 </urlset>
