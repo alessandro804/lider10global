@@ -12,6 +12,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/integrations/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/integrations/tiktok-shop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
+  </url>
+  <url>
     <loc>https://lider10global.com/es/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -22,6 +42,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/es/integraciones/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/tiktok-shop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
+  </url>
+  <url>
     <loc>https://lider10global.com/pt/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -30,5 +70,25 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/tiktok-shop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/tiktok-shop/"/>
   </url>
 </urlset>
