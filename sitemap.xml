@@ -72,6 +72,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/integrations/shein/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/shein/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/shein/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/shein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/shein/"/>
+  </url>
+  <url>
     <loc>https://lider10global.com/es/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -142,6 +152,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
   </url>
   <url>
+    <loc>https://lider10global.com/es/integraciones/shein/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/shein/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/shein/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/shein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/shein/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/mercado-libre/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/mercado-libre/"/>
+
+  </url>
+  <url>
+    <loc>https://lider10global.com/es/integraciones/shopee/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/shopee/"/>
+
+  </url>
+  <url>
     <loc>https://lider10global.com/pt/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -210,5 +246,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/aliexpress/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/aliexpress/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/aliexpress/"/>
+  </url>
+  <url>
+    <loc>https://lider10global.com/pt/integracoes/shein/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lider10global.com/integrations/shein/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lider10global.com/es/integraciones/shein/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lider10global.com/pt/integracoes/shein/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lider10global.com/integrations/shein/"/>
   </url>
 </urlset>
